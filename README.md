@@ -1,76 +1,48 @@
-<div align="center">
- 
-# Christopher Ramessar
- 
-### I make complicated systems understandable for the people who run them, support them, and depend on them.
- 
-[![Skills](https://skillicons.dev/icons?i=python,fastapi,react,ts,nextjs,postgres,docker,aws,linux)](https://skillicons.dev)
- 
-📍 Sayreville, NJ&nbsp; ·&nbsp; 🔗 [Portfolio](https://cramessar.github.io)&nbsp; ·&nbsp; [LinkedIn](https://www.linkedin.com/in/christopher-ramessar/)&nbsp; ·&nbsp; 📫 ramessar40@gmail.com
- 
-</div>
- 
----
- 
-For ~15 years I've worked on the side of software most people never see: the part that keeps running at 3 a.m., the integration that quietly broke for one customer out of thousands, the incident a VP needs explained in two sentences.
- 
-That work taught me how systems actually behave. Here's what I believe about building them.
- 
----
- 
-## 🧭 How I think
- 
-### 1. Every bug is a story with a missing chapter
-When an account-linking integration fails, the system has already told you why. It's in the logs, the request and response, the config. My job is to read the story in order before I guess at the ending. **Engineering escalation is the last chapter, not the first.**
- 
-### 2. Compare known-good to broken
-The fastest path to a root cause is rarely a theory. It's putting a working case next to a failing one and asking what's different. I use that habit on more than integrations: architecture reviews, data quality, even why one team's process works and another's doesn't.
- 
-### 3. Problems hide between the layers
-My title said *Network* Operations, but the hard problems were never only in the network. They sat in the gaps between the application, the middleware, and the API. I try to see the whole stack, because users experience all of it at once.
- 
-### 4. Design for the person reading it at 3 a.m.
-Dashboards, error messages, runbooks and support tools all get read by someone tired and under pressure. If it doesn't make sense to them, it doesn't work. **Observability is empathy for your future self.**
- 
-### 5. Data should feel like a story, not a spreadsheet
-People act on what they understand. That's why I turned a support team's Jira history into a *Year Wrapped*-style story instead of another report. And I left out individual rankings on purpose, because metrics shape behavior and I wanted this one to celebrate the team.
- 
-### 6. Trust is a feature
-A loan calculator shouldn't use dark patterns. A document assistant shouldn't send your files to someone else's server. I build with honest defaults, because the people using a tool can usually tell when it isn't on their side.
- 
-### 7. Translate, don't simplify
-I've spent years explaining certificate changes, zero-day CVEs and resilience trade-offs to directors and the C-suite. The goal isn't to dumb things down. It's to give each audience the part of the truth they need to decide.
- 
----
- 
-## 🔬 Where these ideas live
- 
-| Idea | Where you can see it |
-|---|---|
-| Known-good vs. broken, reading the full story | **[Linkline](https://github.com/Cramessar/linkline-support-console)**: a digital-banking support console built around account-aggregation troubleshooting *(in progress)* |
-| Data as a story, metrics that shape culture | **[SPRKT Engine](https://github.com/Cramessar/jira-analytics-app)**: Jira analytics with a Support Year Wrapped |
-| Privacy and trust by default | **[LocalGPT](https://github.com/Cramessar/local-gpt)**: chat with your documents through local LLMs; nothing leaves your machine |
-| Honest design, no dark patterns | **[Car Pay Clear](https://car-pay-clear.vercel.app)**: the real cost of a car, before the dealer gets to frame it |
-| Design for the 3 a.m. reader | All of the above, plus a decade of incident response |
- 
----
- 
-## 🧰 The toolbox (in service of the ideas)
- 
-**Build** — Python · FastAPI · React · Next.js · TypeScript · Node
-**AI** — LLM integration (OpenAI · Ollama · vLLM) · RAG · embeddings · ChromaDB
-**Data** — PostgreSQL · JQL · Redis · SQLite
-**Run** — Docker · AWS · Terraform · GitHub Actions · Grafana · Prometheus · Loki
- 
-*AWS Certified Cloud Practitioner · Coding Temple Software Engineering*
- 
----
- 
-## 💬 Right now
- 
-I'm working out what support tooling looks like when it's designed by someone who has actually done the job.
- 
-Open to **Application / Software Support leadership**, **Platform & Reliability**, and **AI application** roles, wherever understanding a system matters as much as building it.
- 
+<h1 align="center">Christopher Ramessar</h1>
 
- 
+<p align="center">
+  <strong>I lead application support teams and build the tools I wish I’d had at 3 a.m.</strong>
+</p>
+
+<p align="center">
+  Sayreville, NJ ·
+  <a href="https://cramessar.github.io/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/christopher-ramessar/">LinkedIn</a> ·
+  <a href="mailto:ramessar40@gmail.com">ramessar40@gmail.com</a>
+</p>
+
+I’m Chris. I’ve spent about 15 years in tech, over seven of them in management. During an incident, I’ll dig into an API trace with an engineer, then explain the customer impact and next steps to a VP in two sentences.
+
+At **Access Softek**, my team of seven engineers supports digital banking for **300+ banks and credit unions**. On weekends, I lead eight engineers and two analysts at **Symbotic**, where we support warehouse automation and robotics.
+
+## The API returned `200 OK`. Where’s the joint owner?
+
+I built [**Linkline Support Console**](https://github.com/Cramessar/linkline-support-console) around a fictional support ticket. A credit union member links a joint account, but only one name appears.
+
+When I coach engineers through integration issues, I often ask, **“Can you show me one that works?”**
+
+Put the requests side by side in Linkline. Only the working one sends `include_joint_members`. The API did exactly what the web app asked. Trace the missing flag to [a configuration change](https://github.com/Cramessar/linkline-support-console/blob/main/backend/database/seed.sql), restore it, and both names appear on the next check.
+
+[Read the runbook](https://github.com/Cramessar/linkline-support-console/blob/main/docs/runbooks/joint-member-missing.md) · [See the comparison code](https://github.com/Cramessar/linkline-support-console/blob/main/backend/analytics/compare_analytics.py)
+
+## More tools I’ve built
+
+- **[Relay](https://github.com/Cramessar/cramessar.github.io/tree/main/relay)** · [Try the demo](https://cramessar.github.io/relay/) to check shift coverage, approve time off, and retry a simulated email failure without repeating the successful steps.
+- **[Repomap Atlas](https://github.com/Cramessar/Repomap)** · Trace a function’s callers and dependencies. I used Repomap to see how a change in Relay’s scheduling logic could affect its UI and tests.
+- **[Automation Station](https://github.com/Cramessar/local-gpt)** · Schedule an agent to extract orders from PDFs and spreadsheets. Review the line items before publishing the daily report.
+
+For **Support Year Wrapped**, I turned a year of Jira tickets into a team retrospective. I left out individual rankings because the engineer who helped everyone else solve a tough incident might close zero tickets that day.
+
+## What I work with
+
+**Support** · REST APIs, SQL, Jira, Zendesk, PagerDuty, Grafana, Loki<br>
+**Development** · Python, FastAPI, TypeScript, React, Next.js, PostgreSQL<br>
+**Infrastructure and AI** · AWS, Docker, Linux, Terraform, Ollama, OpenAI
+
+*AWS Certified Cloud Practitioner · Coding Temple, Software Engineering*
+
+Off the clock, I design laser-cut organizers and shadow boxes. One sheet of “3 mm” plywood measured 2.68 mm. Turns out input validation belongs in the workshop, too.
+
+---
+
+I’m open to **leadership roles in application support and technical operations**, as well as work in platform reliability and AI applications. [Get in touch](mailto:ramessar40@gmail.com)
