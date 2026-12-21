@@ -5,6 +5,11 @@
 </p>
 
 <p align="center">
+  <img src="./assets/stack/backend.svg" width="328" alt="Back end — Python, FastAPI, Node.js, PostgreSQL">
+  <img src="./assets/stack/frontend.svg" width="328" alt="Front end — JavaScript, TypeScript, React, Next.js">
+</p>
+
+<p align="center">
   Sayreville, NJ ·
   <a href="https://cramessar.github.io/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/christopher-ramessar/">LinkedIn</a> ·
@@ -35,9 +40,26 @@ For **Support Year Wrapped**, I turned a year of Jira tickets into a team retros
 
 ## What I work with
 
-**Support** · REST APIs, SQL, Jira, Zendesk, PagerDuty, Grafana, Loki<br>
-**Development** · Python, FastAPI, TypeScript, React, Next.js, PostgreSQL<br>
-**Infrastructure and AI** · AWS, Docker, Linux, Terraform, Ollama, OpenAI
+<p align="center">
+  <img src="./assets/stack/support.svg" width="264" alt="Support — Jira, Zendesk, PagerDuty">
+  <img src="./assets/stack/observability.svg" width="264" alt="Observability — Grafana, Prometheus, Loki">
+  <img src="./assets/stack/cloud.svg" width="264" alt="Cloud &amp; systems — AWS, Linux, Cloudflare">
+  <img src="./assets/stack/delivery.svg" width="264" alt="Delivery — Docker, Terraform, GitHub Actions">
+  <img src="./assets/stack/data.svg" width="264" alt="Databases — MySQL, Redis, SQLite">
+  <img src="./assets/stack/ai.svg" width="264" alt="AI &amp; retrieval — OpenAI, Ollama, ChromaDB">
+</p>
+
+<details>
+<summary>Languages, platforms, and tools</summary>
+
+- **Application support** · REST APIs, SQL, Jira, Zendesk, PagerDuty
+- **Development** · Python, JavaScript, TypeScript, FastAPI, Node.js, React, Next.js
+- **Data** · PostgreSQL, MySQL, Redis, SQLite
+- **Infrastructure and delivery** · AWS, Linux, Cloudflare, Docker, Terraform, GitHub Actions
+- **Observability** · Grafana, Prometheus, Loki
+- **AI and retrieval** · OpenAI, Ollama, ChromaDB
+
+</details>
 
 *AWS Certified Cloud Practitioner · Coding Temple, Software Engineering*
 
