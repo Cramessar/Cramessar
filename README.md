@@ -72,9 +72,5 @@ I'm working out what support tooling looks like when it's designed by someone wh
  
 Open to **Application / Software Support leadership**, **Platform & Reliability**, and **AI application** roles, wherever understanding a system matters as much as building it.
  
-<div align="center">
- 
-[![Codewars](https://github.r2v.ch/codewars?user=cramessar&name=true&top_languages=true&stroke=%23b362ff&theme=gradient_dark_by_level)](https://www.codewars.com/users/cramessar)
- 
-</div>
+
  
