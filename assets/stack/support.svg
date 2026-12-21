@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264" height="117" viewBox="0 0 264 117" role="img" aria-labelledby="title">
+<title id="title">Support · Jira, Zendesk, PagerDuty</title>
+<!-- Brand artwork from https://github.com/gilbarbara/logos/tree/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos (CC0).
+-->
+<rect x="3.5" y="3.5" width="257" height="109" rx="13" fill="#121d2c" stroke="#324157"/>
+<text x="132" y="26" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="11.5" letter-spacing="1.4" fill="#5fe3d6" text-anchor="middle">SUPPORT</text>
+<g>
+<rect x="25" y="37" width="40" height="40" rx="10" fill="#f8fafc" stroke="#cedbed" stroke-width="0.9"/>
+<g transform="translate(31.5000 43.5000) scale(0.10546875)">
+<defs>
+        <linearGradient x1="98.0308675%" y1="0.160599572%" x2="58.8877062%" y2="40.7655246%" id="jira-linearGradient-1">
+            <stop stop-color="#0052CC" offset="18%"></stop>
+            <stop stop-color="#2684FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100.665247%" y1="0.45503212%" x2="55.4018095%" y2="44.7269807%" id="jira-linearGradient-2">
+            <stop stop-color="#0052CC" offset="18%"></stop>
+            <stop stop-color="#2684FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g>
+				<path d="M244.657778,0 L121.706667,0 C121.706667,14.7201046 127.554205,28.837312 137.962891,39.2459977 C148.371577,49.6546835 162.488784,55.5022222 177.208889,55.5022222 L199.857778,55.5022222 L199.857778,77.3688889 C199.877391,107.994155 224.699178,132.815943 255.324444,132.835556 L255.324444,10.6666667 C255.324444,4.77562934 250.548815,3.60722001e-16 244.657778,0 Z" fill="#2684FF"></path>
+				<path d="M183.822222,61.2622222 L60.8711111,61.2622222 C60.8907238,91.8874888 85.7125112,116.709276 116.337778,116.728889 L138.986667,116.728889 L138.986667,138.666667 C139.025905,169.291923 163.863607,194.097803 194.488889,194.097778 L194.488889,71.9288889 C194.488889,66.0378516 189.71326,61.2622222 183.822222,61.2622222 Z" fill="url(#jira-linearGradient-1)"></path>
+				<path d="M122.951111,122.488889 L0,122.488889 C3.75391362e-15,153.14192 24.8491913,177.991111 55.5022222,177.991111 L78.2222222,177.991111 L78.2222222,199.857778 C78.241767,230.45532 103.020285,255.265647 133.617778,255.324444 L133.617778,133.155556 C133.617778,127.264518 128.842148,122.488889 122.951111,122.488889 Z" fill="url(#jira-linearGradient-2)"></path>
+		</g>
+</g>
+<text x="45" y="98" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#f1f5fb" text-anchor="middle">Jira</text>
+</g>
+<g>
+<rect x="112" y="37" width="40" height="40" rx="10" fill="#f8fafc" stroke="#cedbed" stroke-width="0.9"/>
+<g transform="translate(118.5000 46.7168) scale(0.10546875)">
+<g>
+        <path d="M118.249172,51.2326115 L118.249172,194.005605 L0,194.005605 L118.249172,51.2326115 Z M118.249172,2.84217094e-14 C118.249172,32.6440764 91.7686624,59.124586 59.124586,59.124586 C26.4805096,59.124586 0,32.6440764 0,2.84217094e-14 L118.249172,2.84217094e-14 Z M137.750828,194.005605 C137.750828,161.328917 164.198726,134.881019 196.875414,134.881019 C229.552102,134.881019 256,161.361529 256,194.005605 L137.750828,194.005605 Z M137.750828,142.740382 L137.750828,0 L256,0 L137.750828,142.740382 Z" fill="#03363D"></path>
+    </g>
+</g>
+<text x="132" y="98" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#f1f5fb" text-anchor="middle">Zendesk</text>
+</g>
+<g>
+<rect x="199" y="37" width="40" height="40" rx="10" fill="#f8fafc" stroke="#cedbed" stroke-width="0.9"/>
+<g transform="translate(209.7097 43.5000) scale(0.07258065)">
+<title>PagerDuty</title>
+    <g>
+        <path d="M54.5538972,272.557214 L54.5538972,371.475954 L0,371.475954 L0,272.557214 L54.5538972,272.557214 Z M109.046548,0.000774792703 C155.791517,0.0522613599 176.052007,2.70434494 204.842454,18.2553897 C236.470978,35.2371476 256,68.9883914 256,111.018242 C256,150.076285 240.079602,183.827529 209.512438,203.993367 C181.492537,222.6733 149.651741,225.220564 107.197347,225.220564 L107.197347,225.220564 L0,225.220564 L0,0 Z M117.785558,47.7544491 L116.112769,47.761194 L54.5538972,48.185738 L54.5538972,178.096186 L119.721393,178.096186 C165.359867,178.096186 200.172471,159.840796 200.172471,111.655058 C200.172471,66.8656716 172.15257,47.3366501 116.112769,47.761194 Z" fill="#06AC38"></path>
+    </g>
+</g>
+<text x="219" y="98" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#f1f5fb" text-anchor="middle">PagerDuty</text>
+</g>
+</svg>
